@@ -3,6 +3,7 @@ Have you ever heard of the Nine Sacred Woods of Beltane? Alder, Ash, Birch, Hawt
 Beltane, celebrated May 1st kicks off the merry month of May! This fire festival is celebrated with bonfires, feasting, dancing around the Maypole and lots of sexual energy. I love fire festivals, Beltane being one of my favorites, and I loved the idea of creating a Casting Herbal blend with woods and flowers indicative to the Beltane holiday (also known as Mayday), to throw right into the bonfire as a personal offering. Thats when my Fires of Beltane Casting Herbs were born.
 
 •	**[spell candles](http://whitemagickalchemyblog.com/witchcraft-supplies/)**
+
 •	**[spell kits](http://whitemagickalchemyblog.com/witchcraft-supplies/)**
 
 ![](https://s.dailystrength.org/uploaded/201812/bc6823d0acd5cd56d2e1d0a991dfe0fd62cf9bbd.png)
